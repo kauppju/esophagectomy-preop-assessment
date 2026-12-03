@@ -26,8 +26,8 @@ The development-only browser dependency is Playwright Core. Run `npm run test:un
 
 - Read the [content and evidence audit](docs/evidence-review.md) and [original checklist](docs/original-checklist.md).
 - See the [methodology](docs/methodology.md), [clinical validation plan](docs/clinical-validation-plan.md), and [regulatory assessment](docs/regulatory-assessment.md). Software test results provide no clinical validation.
-- After human approval of the audited revision, connect the independent repository to GitHub and make the approved content public. Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. Run **Deploy ESTA to GitHub Pages** from `main` with the audit approval input selected. The workflow tests first, then uploads the public static files and emits the Pages URL. [GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
-- Confirm the deployed URL opens and repeats the default, selection, and reset flow. Set the release tag and update the citation metadata when the remote and project credit are confirmed.
+- Before deploying a revision, record human approval of its content audit. Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. Run **Deploy ESTA to GitHub Pages** from `main` with the audit approval input selected. The workflow tests first, then uploads the public static files and emits the Pages URL. [GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+- Confirm the deployed URL opens and repeats the default, selection, and reset flow. Tag the verified release revision.
 
 ## Licensing
 

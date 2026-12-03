@@ -1,6 +1,6 @@
 # ESTA v0.1.0 implementation report
 
-**Status** Local release candidate awaiting human approval of public content.
+**Status** Release v0.1.0 approved for public distribution. Clinical review remains pending.
 
 ## Delivered
 
@@ -17,6 +17,6 @@ The LVRS application could not be located in the available local workspace or Gi
 
 **Passed locally on 2026-12-03.** `npm test` passed all 11 checks, six for logic and data and five in Chromium 159. The browser checks run over loopback on a project subpath with fictional selections. They cover reflow at 320 and 390 CSS pixels, keyboard navigation, selection and reset, readable missing-evidence fallbacks, offline operation after loading, zero interaction requests, and empty browser storage. The clinical validation plan describes separate future work.
 
-## Pending release
+## Public release
 
-Human approval is pending. The [evidence audit](docs/evidence-review.md) lists the clinical questions and source gaps. The GitHub remote and Pages deployment will be created after approval. Public URLs are currently unavailable.
+The project owner approved the content audit and publication of the historical checklist on 2026-12-03. The [evidence audit](docs/evidence-review.md) lists the open clinical questions and source gaps.

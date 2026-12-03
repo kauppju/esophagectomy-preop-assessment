@@ -1,6 +1,6 @@
 # Evidence review and publication audit
 
-**Review date 2026-12-03 · Clinical approval pending · Local prototype v0.1.0**
+**Review date 2026-12-03 · Clinical review pending · Prototype v0.1.0**
 
 The working copy preserves 27 historical rows across nine domains, with 51 separately identified criteria. The criterion-level audit is in [the evidence map](../data/evidence-map.json) and in the app’s Evidence view. All 51 categories remain unvalidated and all 51 entries await clinical review.
 
@@ -43,10 +43,10 @@ The historical bibliography contains shorthand entries. The exact DUCA and D’J
 
 ## Publication approval
 
-- **Pending.** Approve release of this specific content and evidence audit as an educational prototype. Verify ownership and publication permission for the historical checklist and confirm the software credit line in `LICENSE` and `CITATION.cff`.
-- Check the ASA statement and full NCCN version, review evidence-to-claim mappings and original wording, and approve how unresolved thresholds and limitations are displayed.
+- **Approved for public release on 2026-12-03.** The project owner approved this audit for publication as an educational prototype and authorized redistribution of the preserved historical checklist. [Decision record](../decisions.md)
+- Clinical review remains open. Check the ASA statement and full NCCN version, and review the evidence mappings, unresolved thresholds, and limitations before relying on any proposed criterion in research.
 - Confirm the application contains fictional examples only and the public asset bundle excludes registry and patient material.
-- Record approval and any resulting content amendments with date and reviewer role. A content approval for publication is distinct from clinical validation.
+- Record subsequent content amendments with date and reviewer role. Publication approval is distinct from clinical validation.
 
 ## Claim index
 
