@@ -1,0 +1,52 @@
+name: Deploy ESTA to GitHub Pages
+
+on:
+  workflow_dispatch:
+    inputs:
+      audit_approved:
+        description: Human approval recorded for public release of this content and evidence audit
+        required: true
+        type: boolean
+        default: false
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: inputs.audit_approved && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npx playwright-core install --with-deps chromium
+      - run: npm test
+      - name: Assemble public static files
+        run: |
+          mkdir -p _site
+          cp index.html favicon.svg _site/
+          cp -R css js data docs _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

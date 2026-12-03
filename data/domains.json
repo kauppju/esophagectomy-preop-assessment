@@ -1,0 +1,212 @@
+{
+  "version": "0.1.0",
+  "domains": [
+    {
+      "id": "cardiac",
+      "name": "Cardiac",
+      "subtitle": "Cardiovascular disease and ventricular function",
+      "notes": "“Recent” and stability are context dependent. The blanket six-month MI window, EF bands, and automatic use of ASA IV need review. Clarify handling of simultaneous findings.",
+      "rows": [
+        {
+          "id": "cardiac-red",
+          "category": "red",
+          "originalDescription": "Recent MI <6mo, unstable angina, EF <30%, severe valve disease not corrected"
+        },
+        {
+          "id": "cardiac-amber",
+          "category": "amber",
+          "originalDescription": "EF 30–50%, stable arrhythmia, prior CABG/TAVI compensated"
+        },
+        {
+          "id": "cardiac-green",
+          "category": "green",
+          "originalDescription": "EF >50%, no unstable CAD"
+        }
+      ]
+    },
+    {
+      "id": "pulmonary",
+      "name": "Pulmonary",
+      "subtitle": "Lung function and respiratory support",
+      "notes": "Specify percent predicted and the reference equations. The slash in the amber row leaves discordant FEV₁ and DLCO unclear. Define how oxygen use and fibrosis interact with spirometry.",
+      "rows": [
+        {
+          "id": "pulmonary-red",
+          "category": "red",
+          "originalDescription": "FEV₁ <40% or DLCO <40%, oxygen-dependent, progressive fibrosis"
+        },
+        {
+          "id": "pulmonary-amber",
+          "category": "amber",
+          "originalDescription": "FEV₁/DLCO 40–60%"
+        },
+        {
+          "id": "pulmonary-green",
+          "category": "green",
+          "originalDescription": "FEV₁ >60%, DLCO >60%"
+        }
+      ]
+    },
+    {
+      "id": "functional",
+      "name": "Functional capacity",
+      "subtitle": "Exercise tolerance and mobility",
+      "notes": "500 m appears twice. Continuous values between 14 and 15 are unspecified if the range ends at 14. Define test protocols, VO₂peak versus VO₂max, and discordant results.",
+      "rows": [
+        {
+          "id": "functional-red",
+          "category": "red",
+          "originalDescription": "Cannot climb 1 flight, VO₂max <10 ml/kg/min, walk <200m"
+        },
+        {
+          "id": "functional-amber",
+          "category": "amber",
+          "originalDescription": "1–2 flights, VO₂max 10–14, walk 200–500m"
+        },
+        {
+          "id": "functional-green",
+          "category": "green",
+          "originalDescription": "≥3 flights, VO₂max ≥15, walk ≥500m"
+        }
+      ]
+    },
+    {
+      "id": "nutrition",
+      "name": "Nutrition",
+      "subtitle": "Weight trajectory, intake, and muscle reserve",
+      "notes": "BMI below 16 also satisfies BMI below 18.5. Exactly 18.5 has no explicit BMI category. Weight-loss duration and method, cachexia, albumin context, and sarcopenia definition need review.",
+      "rows": [
+        {
+          "id": "nutrition-red",
+          "category": "red",
+          "originalDescription": "BMI <16 or refractory cachexia"
+        },
+        {
+          "id": "nutrition-amber",
+          "category": "amber",
+          "originalDescription": "BMI <18.5, >15% wt loss, albumin <30 g/L, sarcopenia"
+        },
+        {
+          "id": "nutrition-green",
+          "category": "green",
+          "originalDescription": "BMI >18.5, stable nutrition"
+        }
+      ]
+    },
+    {
+      "id": "liver",
+      "name": "Liver",
+      "subtitle": "Cirrhosis and hepatic reserve",
+      "notes": "Resolve how decompensation and portal hypertension should be described. The cited operated cohort included no Child-Pugh C cases. The green row omits other liver disease.",
+      "rows": [
+        {
+          "id": "liver-red",
+          "category": "red",
+          "originalDescription": "Child B–C cirrhosis"
+        },
+        {
+          "id": "liver-amber",
+          "category": "amber",
+          "originalDescription": "Child A compensated cirrhosis"
+        },
+        {
+          "id": "liver-green",
+          "category": "green",
+          "originalDescription": "No cirrhosis"
+        }
+      ]
+    },
+    {
+      "id": "renal",
+      "name": "Renal",
+      "subtitle": "Kidney function and dialysis",
+      "notes": "KDIGO G3–G4 spans 15–59 in standard eGFR units. The draft’s 15–45 range leaves values above 45 through 59 outside that stated range. Define chronicity, acute dysfunction, and dialysis context.",
+      "rows": [
+        {
+          "id": "renal-red",
+          "category": "red",
+          "originalDescription": "Dialysis-dependent, eGFR <15"
+        },
+        {
+          "id": "renal-amber",
+          "category": "amber",
+          "originalDescription": "CKD stage 3–4 (eGFR 15–45)"
+        },
+        {
+          "id": "renal-green",
+          "category": "green",
+          "originalDescription": "Normal or mild CKD"
+        }
+      ]
+    },
+    {
+      "id": "cognition",
+      "name": "Cognition and rehabilitation",
+      "subtitle": "Cognition, independence, and support",
+      "notes": "Define ADL instrument, baseline, support and reversible impairment. Cognition, frailty, rehabilitation needs, and ADL dependence can diverge.",
+      "rows": [
+        {
+          "id": "cognition-red",
+          "category": "red",
+          "originalDescription": "Dementia with heavy ADL dependence"
+        },
+        {
+          "id": "cognition-amber",
+          "category": "amber",
+          "originalDescription": "Mild cognitive impairment, independent ADLs, mild support"
+        },
+        {
+          "id": "cognition-green",
+          "category": "green",
+          "originalDescription": "Intact cognition, independent ADLs"
+        }
+      ]
+    },
+    {
+      "id": "systemic",
+      "name": "Systemic risks",
+      "subtitle": "Alcohol, immune status, and prior illness",
+      "notes": "Define exposure, dose and timing, abstinence, and disease control. Prior lung injury or fibrosis may overlap with pulmonary criteria.",
+      "rows": [
+        {
+          "id": "systemic-red",
+          "category": "red",
+          "originalDescription": "Ongoing heavy alcohol, active immunosuppression, uncontrolled autoimmune disease"
+        },
+        {
+          "id": "systemic-amber",
+          "category": "amber",
+          "originalDescription": "Past ARDS, prior chemo/radiation fibrosis, ex-alcoholic abstinent"
+        },
+        {
+          "id": "systemic-green",
+          "category": "green",
+          "originalDescription": "None"
+        }
+      ]
+    },
+    {
+      "id": "vascular",
+      "name": "Vascular status",
+      "subtitle": "Arterial disease and gastric conduit inflow",
+      "notes": "Specify arterial territory, severity, patency, and collateral assessment. Patent trunks and calcification can coexist. “No severe ASO” can overlap with amber diffuse disease.",
+      "rows": [
+        {
+          "id": "vascular-red",
+          "category": "red",
+          "originalDescription": "Severe visceral ASO (occluded SMA/celiac, poor inflow)"
+        },
+        {
+          "id": "vascular-amber",
+          "category": "amber",
+          "originalDescription": "Diffuse ASO/calcified aorta but patent trunks"
+        },
+        {
+          "id": "vascular-green",
+          "category": "green",
+          "originalDescription": "No severe ASO"
+        }
+      ]
+    }
+  ]
+}

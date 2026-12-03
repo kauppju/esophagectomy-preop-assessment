@@ -1,0 +1,260 @@
+{
+  "references": [
+    {
+      "id": "asa",
+      "title": "ASA Statement on ASA Physical Status Classification System",
+      "year": 2026,
+      "url": "https://doi.org/10.1097/ao9.0000000000000002",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "ASA physical status describes preanesthetic comorbidity. A count of colored domains is outside the classification. The 2026 bibliographic record was located, but full text was inaccessible during this review."
+    },
+    {
+      "id": "aha",
+      "title": "2024 AHA/ACC guideline for perioperative cardiovascular management for noncardiac surgery",
+      "year": 2024,
+      "url": "https://doi.org/10.1161/cir.0000000000001285",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Supports condition-specific assessment of acute coronary syndromes, heart failure, arrhythmias, and valvular disease, and structured evaluation of functional capacity such as DASI."
+    },
+    {
+      "id": "aha-reaffirmed",
+      "title": "ACC publication record for the 2026 reaffirmation of the noncardiac surgery guideline",
+      "year": 2026,
+      "url": "https://www.acc.org/Guidelines/Guidelines/2024/09/24/12/04/Perioperative-CV-Management-for-Noncardiac-Surgery-Guideline",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Confirms the 2024 perioperative cardiovascular guideline was reaffirmed in 2026."
+    },
+    {
+      "id": "esc",
+      "title": "2022 ESC guidelines for cardiovascular assessment and management in non-cardiac surgery",
+      "year": 2022,
+      "url": "https://doi.org/10.1093/eurheartj/ehac270",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Supports integrating cardiovascular conditions, functional capacity and procedural risk. Valve-specific assessment depends on lesion, symptoms and surgical context."
+    },
+    {
+      "id": "esmo",
+      "title": "ESMO living guideline for gastric and oesophageal cancer — local and locoregional disease",
+      "year": null,
+      "url": "https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-gastric-and-oesophageal-cancer/local-and-locoregional-disease",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Provides oncology treatment-pathway context for localized and locoregional disease. The living page was checked at the audit date."
+    },
+    {
+      "id": "nccn",
+      "title": "NCCN Guidelines Insights: Esophageal and Esophagogastric Junction Cancers, Version 4.2026",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42753809/",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Verifies the v4.2026 Insights publication and its coverage of advanced squamous-cell carcinoma therapy. The complete current guideline and its surgical evaluation sections still require licensed review."
+    },
+    {
+      "id": "asco",
+      "title": "Treatment of Locally Advanced Esophageal Carcinoma: ASCO Guideline",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32568633/",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Supports a histology-specific multimodality treatment approach for locally advanced disease."
+    },
+    {
+      "id": "asco-update",
+      "title": "ASCO rapid recommendation update for locally advanced esophageal carcinoma",
+      "year": 2021,
+      "url": "https://doi.org/10.1200/JCO.21.01831",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Addresses adjuvant immunotherapy after preoperative chemoradiotherapy and resection with residual disease."
+    },
+    {
+      "id": "asco-living",
+      "title": "ASCO living guideline for immunotherapy and targeted therapy in advanced gastroesophageal cancer",
+      "year": 2026,
+      "url": "https://ascopubs.org/guidelines/immunotherapy-and-targeted-therapy-advanced-gastroesophageal-cancer",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "The reviewed living version addresses unresectable locally advanced, advanced or metastatic disease, a different population from the resectable surgical pathway."
+    },
+    {
+      "id": "espen",
+      "title": "ESPEN guideline on clinical nutrition in surgery — Update 2025",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.clnu.2025.08.029",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Supports routine nutritional assessment, assessment of sarcopenia and frailty, and perioperative nutritional support for patients at risk, with upper gastrointestinal surgery context."
+    },
+    {
+      "id": "eras",
+      "title": "ERAS Society recommendations for perioperative care in esophagectomy",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30276441/",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Provides esophagectomy-specific enhanced recovery guidance including preoperative nutritional and risk-factor assessment and optimization."
+    },
+    {
+      "id": "kdigo",
+      "title": "KDIGO 2024 guideline for evaluation and management of chronic kidney disease",
+      "year": 2024,
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+      "type": "Guideline or professional standard",
+      "supportedClaim": "Defines CKD classification by cause, GFR and albuminuria with chronicity. G3a is 45–59, G3b 30–44, G4 15–29, and G5 below 15 mL/min/1.73 m². These stages describe kidney disease."
+    },
+    {
+      "id": "cfs",
+      "title": "Rockwood et al. — A global clinical measure of fitness and frailty in elderly people",
+      "year": 2005,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16129869/",
+      "type": "Original cohort study",
+      "supportedClaim": "Supports a graded clinical frailty construct based on global fitness and dependence in older adults."
+    },
+    {
+      "id": "cfs-eso",
+      "title": "Frailty Assessed by the Clinical Frailty Scale is Associated with Prognosis After Esophagectomy",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36881280/",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "Reports an association between preoperative Clinical Frailty Scale and prognosis in an esophagectomy cohort."
+    },
+    {
+      "id": "lung-cohort",
+      "title": "Kim et al. — Preoperative DLco and FEV1 are correlated with postoperative pulmonary complications in patients after esophagectomy",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41598-024-56593-2",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "Lower preoperative DLCO and FEV1 were associated with pulmonary complications. The study compared cohort-defined lung function groups."
+    },
+    {
+      "id": "cpet-patel",
+      "title": "Patel et al. — Cardiopulmonary fitness predicts postoperative major morbidity after esophagectomy for patients with cancer",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31342676/",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "Reports a relationship between CPET fitness variables and major morbidity in an esophagectomy cohort."
+    },
+    {
+      "id": "cpet-pooled",
+      "title": "Sivakumar et al. — Identifying the limitations of cardiopulmonary exercise testing prior to esophagectomy using a pooled analysis of patient-level data",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35138383/",
+      "type": "Pooled patient-level analysis",
+      "supportedClaim": "Assesses limited standalone discrimination of oxygen uptake measures for postoperative adverse outcomes after esophagectomy."
+    },
+    {
+      "id": "walk-inoue",
+      "title": "Inoue et al. — Preoperative six-minute walk distance as a predictor of postoperative complication in patients with esophageal cancer",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31111872/",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "Evaluates a timed six-minute walk test in relation to postoperative complications in esophageal cancer surgery."
+    },
+    {
+      "id": "exercise-ikeda",
+      "title": "Ikeda et al. — Preoperative exercise capacity as a predictor of postoperative pulmonary complications in patients with esophageal cancer",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s10388-026-01226-y",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "Compares feasibility of the six-minute walk test and 30-second chair-stand test and evaluates chair-stand performance in relation to pulmonary complications."
+    },
+    {
+      "id": "dialysis-series",
+      "title": "Esophageal Cancer Surgery in Dialyzed Patients: A Single Institution Case Series",
+      "year": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9585335/",
+      "type": "Esophagectomy case series",
+      "supportedClaim": "Describes operative experience in a small set of selected dialysis patients; it cannot estimate generalizable risk or stage-specific effects."
+    },
+    {
+      "id": "cirrhosis",
+      "title": "Can oesophagectomy be performed for patients with oesophageal carcinoma and concomitant liver cirrhosis?",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28520878/",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "A propensity-matched cohort including Child-Pugh A and B reported greater operative mortality with cirrhosis; Child-Pugh C was absent."
+    },
+    {
+      "id": "sarcopenia",
+      "title": "Sarcopenia impacts perioperative and survival outcomes after esophagectomy for cancer: a multicenter study",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38548573/",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "Reports associations between sarcopenia and perioperative and survival outcomes in a multicenter cohort."
+    },
+    {
+      "id": "calcification",
+      "title": "Calcification of arteries supplying the gastric tube: a new risk factor for anastomotic leakage after esophageal surgery",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25119021/",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "CT calcification in the aorta and right postceliac arteries was associated with leak after gastric tube reconstruction."
+    },
+    {
+      "id": "celiac",
+      "title": "Stenosis of the celiac trunk is associated with anastomotic leak after Ivor-Lewis esophagectomy",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30820543/",
+      "type": "Esophagectomy observational study",
+      "supportedClaim": "Prospective observational cohort found a relationship between CT-detected celiac stenosis and leak after Ivor Lewis esophagectomy."
+    },
+    {
+      "id": "perfusion",
+      "title": "Fluorescence quantitative assessment of blood perfusion in the gastric conduit to reduce anastomotic leakage after esophagectomy",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40835759/",
+      "type": "Randomized trial",
+      "supportedClaim": "Evaluates an intraoperative fluorescence-guided intervention on gastric conduit anastomotic outcomes. It addresses intraoperative perfusion, a different measurement from preoperative CT calcification."
+    },
+    {
+      "id": "duca",
+      "title": "Outcomes of esophagogastric cancer surgery during eight years of surgical auditing by DUCA",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34334633/",
+      "type": "National registry study",
+      "supportedClaim": "Reports trends in case mix, processes and surgical outcomes during the Dutch audit."
+    },
+    {
+      "id": "eccg",
+      "title": "ECCG international consensus on standardizing esophagectomy complications data collection",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25607756/",
+      "type": "Consensus definitions",
+      "supportedClaim": "Provides standardized definitions for prospective complication reporting."
+    },
+    {
+      "id": "eccg-benchmark",
+      "title": "Benchmarking Complications Associated With Esophagectomy",
+      "year": 2019,
+      "url": "https://doi.org/10.1097/sla.0000000000002611",
+      "type": "Multicenter registry study",
+      "supportedClaim": "Demonstrates complication benchmarking using consensus definitions."
+    },
+    {
+      "id": "djourno",
+      "title": "D’Journo et al. — Risk Prediction Model of 90-Day Mortality After Esophagectomy for Cancer",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34160587/",
+      "type": "Prediction model study",
+      "supportedClaim": "Developed and evaluated a separate 90-day mortality model using multinational data from patients who underwent surgery."
+    },
+    {
+      "id": "sts",
+      "title": "2024 update of the STS short-term esophagectomy risk model",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38950724/",
+      "type": "Prediction model study",
+      "supportedClaim": "Reports development and evaluation of separate short-term mortality and morbidity models using STS registry data. Published in the October 2024 issue."
+    },
+    {
+      "id": "external-validation",
+      "title": "Validation of mortality risk scores after esophagectomy",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39875671/",
+      "type": "External validation study",
+      "supportedClaim": "Evaluated several published scores in an independent cohort, illustrating the need to check performance in the target setting."
+    },
+    {
+      "id": "sts-long",
+      "title": "Risk Model for Long-Term Mortality after Esophageal Cancer Resection",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085564/",
+      "type": "Prediction model study",
+      "supportedClaim": "Uses STS data for a separate long-term mortality model. Its endpoint differs from short-term morbidity and mortality."
+    }
+  ]
+}

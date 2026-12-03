@@ -1,0 +1,7 @@
+# Preliminary regulatory assessment
+
+**Scope at 2026-12-03.** ESTA v0.1.0 illustrates a historical checklist with fictional choices. It displays the selected categories and counts. It has no patient data fields, diagnostic classification, patient-specific risk prediction, treatment recommendation, or hospital integration.
+
+EU medical device software qualification depends on intended purpose as expressed through claims, documentation and functions. The current educational-only design limits the intended purpose. The release has no formal qualification, conformity assessment, or CE marking. A change to patient-specific risk estimates, automatic eligibility logic, treatment recommendations, or clinical workflow integration would require a fresh regulatory assessment before use. Review MDR Article 2 and Annex VIII Rule 11 where relevant with the project’s regulatory lead and Finnish authority guidance. [EU MDR](https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng), [MDCG 2019-11 rev. 1](https://health.ec.europa.eu/system/files/2025-06/mdcg_2019_11_en.pdf), [Fimea intended purpose and classification](https://fimea.fi/en/medical-devices/placing-a-medical-device-on-the-market/intended-purpose-and-classification)
+
+The public prototype accepts only predefined radio choices and stores them in page memory. Its host still handles ordinary static file requests. User-initiated outbound citations open separately with no referrer. Clinical study data would require its own approved environment, governance, and controls.

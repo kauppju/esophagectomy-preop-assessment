@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use the ESTA software, please cite this prototype."
+title: "ESTA: Esophagectomy Preoperative Stress Tolerance Assessment"
+type: software
+authors:
+  - name: ESTA contributors
+version: 0.1.0
+license: MIT
+abstract: "A deterministic, unvalidated educational and research prototype for exploring a historical esophagectomy checklist using fictional examples."

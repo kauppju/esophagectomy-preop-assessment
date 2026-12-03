@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>ESTA · Esophagectomy Preoperative Stress Tolerance Assessment</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><img src="favicon.svg" alt="" width="40" height="40"></span>
+        <span><strong>ESTA</strong><small>Esophagectomy Preoperative<br class="brand-break"> Stress Tolerance Assessment</small></span>
+      </div>
+      <nav aria-label="Main views">
+        <a href="#assessment" aria-current="page">Assessment</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#about">About <span class="about-full">&amp; methodology</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript><p class="notice">JavaScript is required to run this local demonstration.</p></noscript>
+    <p id="load-status" role="status">Loading assessment and evidence…</p>
+
+    <section id="assessment" aria-labelledby="assessment-title" hidden>
+      <div class="intro">
+        <p class="eyebrow"><span></span> UNVALIDATED EDUCATIONAL &amp; RESEARCH PROTOTYPE</p>
+        <h1 id="assessment-title">Preoperative assessment</h1>
+        <p class="lede">Explore nine domains of physiological reserve before esophagectomy. Use fictional examples only.</p>
+      </div>
+      <div class="assessment-layout">
+        <div class="domains-area">
+          <div class="section-head">
+            <div class="section-title">
+              <h2>Assessment domains</h2>
+              <button type="button" class="summary-jump" id="summary-jump">View summary</button>
+            </div>
+            <p>Select one state per domain. Expand a domain to review the original draft criteria and the evidence notes.</p>
+          </div>
+          <div id="domains" class="domains"></div>
+        </div>
+        <aside class="summary panel" id="assessment-summary" aria-labelledby="summary-heading" tabindex="-1">
+          <div class="summary-heading">
+            <h2 id="summary-heading">Assessment summary</h2>
+            <button type="button" class="reset" id="reset">Reset</button>
+          </div>
+          <p class="muted summary-caption">Counts reflect your selections.</p>
+          <dl id="counts" class="counts"></dl>
+          <p class="sr-only" id="summary-announcement" role="status" aria-atomic="true"></p>
+          <div class="distribution" id="distribution" aria-hidden="true"></div>
+          <h3>Domain selections</h3>
+          <ul id="selections" class="selections"></ul>
+          <p class="unresolved" id="unresolved"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="evidence" aria-labelledby="evidence-title" hidden>
+      <div class="intro">
+        <p class="eyebrow"><span></span> CONTENT AUDIT</p>
+        <h1 id="evidence-title">Evidence</h1>
+        <p class="lede">Explore the evidence behind each draft criterion and where clinical review is still needed.</p>
+      </div>
+      <div class="evidence-layout">
+        <div class="panel content">
+          <h2>Criterion audit</h2>
+          <p id="audit-status"></p>
+          <label for="evidence-domain">Filter by domain</label>
+          <select id="evidence-domain"><option value="">All domains</option></select>
+          <div id="audit-results" class="audit-results"></div>
+        </div>
+        <div class="evidence-side">
+          <section class="panel content" aria-labelledby="evidence-types"><h2 id="evidence-types">Evidence types</h2><dl id="evidence-legend" class="legend"></dl></section>
+          <section class="panel content" aria-labelledby="references-heading"><h2 id="references-heading">Reference library</h2><p class="muted">Each source is paired with the claim it supports.</p><ul id="references" class="references"></ul></section>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title" hidden>
+      <div class="intro">
+        <p class="eyebrow"><span></span> UNVALIDATED EDUCATIONAL &amp; RESEARCH PROTOTYPE</p>
+        <h1 id="about-title">About &amp; methodology</h1>
+        <p class="lede">ESTA is an educational interface for exploring a historical esophagectomy checklist and its evidence.</p>
+      </div>
+      <div class="about-grid">
+        <article class="panel content">
+          <h2>How the demonstration works</h2>
+          <p>Every domain starts as Unknown. The summary counts the selected states and identifies unresolved domains. Use fictional examples only.</p>
+          <p>The prototype reports selections only. It produces no predicted mortality or morbidity, ASA classification, eligibility rating, or recommendation for surgery.</p>
+          <h2>Privacy and offline use</h2>
+          <p>Selections live in the open page’s memory. Reloading or closing the page clears them. The app loads static files from its host. Once loaded, the three views and selections work offline in that tab.</p>
+          <h2>Software verification and clinical validation</h2>
+          <p>Automated tests check software behavior with synthetic selections. Clinical validation would require independent clinical review and studies in the intended population.</p>
+        </article>
+        <article class="panel content">
+          <h2>Project documentation</h2>
+          <ul class="doc-links">
+            <li><a href="docs/methodology.md">Methodology and historical decision hypothesis</a></li>
+            <li><a href="docs/original-checklist.md">Original checklist</a></li>
+            <li><a href="docs/evidence-review.md">Evidence review and publication audit</a></li>
+            <li><a href="docs/clinical-validation-plan.md">Clinical validation plan</a></li>
+            <li><a href="docs/regulatory-assessment.md">Regulatory assessment</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>ESTA v0.1.0</span><span>Educational and research prototype · Fictional examples only</span></footer>
+</body>
+</html>

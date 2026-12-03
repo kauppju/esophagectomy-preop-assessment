@@ -1,0 +1,845 @@
+{
+  "reviewDate": "2026-12-03",
+  "statuses": {
+    "guideline-supported": {
+      "label": "Guideline-supported construct",
+      "description": "A guideline supports assessment or definition of the named finding. The draft category and combination remain unvalidated."
+    },
+    "esophagectomy-observational": {
+      "label": "Esophagectomy observational evidence",
+      "description": "A study in esophagectomy supports an association. The draft threshold or category remains unvalidated."
+    },
+    "extrapolated": {
+      "label": "Evidence extrapolated from other populations",
+      "description": "Evidence comes from another population and needs direct applicability review."
+    },
+    "expert-proposed": {
+      "label": "Expert-proposed threshold or rule",
+      "description": "The draft proposes the boundary or rule. Related evidence, where linked, supplies context."
+    },
+    "unverified": {
+      "label": "Unverified criterion",
+      "description": "This review identified no direct support for the proposed use."
+    }
+  },
+  "criteria": [
+    {
+      "id": "cardiac-red-01",
+      "rowId": "cardiac-red",
+      "domainId": "cardiac",
+      "originalDescription": "Recent MI <6mo",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "aha",
+        "esc"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "Timing depends on the coronary event, intervention, clinical stability, antiplatelet plan and surgery urgency. The blanket six-month rule is unsupported.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cardiac-red-02",
+      "rowId": "cardiac-red",
+      "domainId": "cardiac",
+      "originalDescription": "unstable angina",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "aha",
+        "esc"
+      ],
+      "evidenceStatus": "guideline-supported",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "Acute ischemia is a perioperative concern. The red assignment and aggregate rule lack validation.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cardiac-red-03",
+      "rowId": "cardiac-red",
+      "domainId": "cardiac",
+      "originalDescription": "EF <30%",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "aha"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "Reduced LVEF and symptomatic heart failure inform risk. This EF boundary has no ESTA validation.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cardiac-red-04",
+      "rowId": "cardiac-red",
+      "domainId": "cardiac",
+      "originalDescription": "severe valve disease not corrected",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "aha",
+        "esc"
+      ],
+      "evidenceStatus": "guideline-supported",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "The implications depend on lesion, symptoms, ventricular function and surgery context.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cardiac-amber-01",
+      "rowId": "cardiac-amber",
+      "domainId": "cardiac",
+      "originalDescription": "EF 30–50%",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "aha"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "A continuous EF measurement and clinical status carry information; the amber band is draft-defined.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cardiac-amber-02",
+      "rowId": "cardiac-amber",
+      "domainId": "cardiac",
+      "originalDescription": "stable arrhythmia",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "aha",
+        "esc"
+      ],
+      "evidenceStatus": "guideline-supported",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "Assess rhythm type, symptoms and control. Stability is undefined in the draft.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cardiac-amber-03",
+      "rowId": "cardiac-amber",
+      "domainId": "cardiac",
+      "originalDescription": "prior CABG/TAVI compensated",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "aha",
+        "esc"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "CABG and TAVI are distinct histories. Define timing and what compensated means.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cardiac-green-01",
+      "rowId": "cardiac-green",
+      "domainId": "cardiac",
+      "originalDescription": "EF >50%",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "aha"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "Preserved EF does not exclude heart failure or ischemic risk.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cardiac-green-02",
+      "rowId": "cardiac-green",
+      "domainId": "cardiac",
+      "originalDescription": "no unstable CAD",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "aha",
+        "esc"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "Absence of unstable CAD does not resolve other cardiovascular findings.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "pulmonary-red-01",
+      "rowId": "pulmonary-red",
+      "domainId": "pulmonary",
+      "originalDescription": "FEV₁ <40% or DLCO <40%",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "lung-cohort"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct association; threshold untested",
+      "limitations": "The cohort reports associations using other cut points. Require reference equations, units and an approach to discordance.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "pulmonary-red-02",
+      "rowId": "pulmonary-red",
+      "domainId": "pulmonary",
+      "originalDescription": "oxygen-dependent",
+      "proposedCategory": "red",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "Define baseline requirement, indication and stability.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "pulmonary-red-03",
+      "rowId": "pulmonary-red",
+      "domainId": "pulmonary",
+      "originalDescription": "progressive fibrosis",
+      "proposedCategory": "red",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "Define cause, progression and relationship to systemic prior treatment fibrosis.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "pulmonary-amber-01",
+      "rowId": "pulmonary-amber",
+      "domainId": "pulmonary",
+      "originalDescription": "FEV₁/DLCO 40–60%",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "lung-cohort"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct association; band untested",
+      "limitations": "The draft leaves unclear whether both tests must fall in the band.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "pulmonary-green-01",
+      "rowId": "pulmonary-green",
+      "domainId": "pulmonary",
+      "originalDescription": "FEV₁ >60%, DLCO >60%",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "lung-cohort"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct association; band untested",
+      "limitations": "The evidence does not establish a low-risk classification at these values.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-red-01",
+      "rowId": "functional-red",
+      "domainId": "functional",
+      "originalDescription": "Cannot climb 1 flight",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "esc"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "The source addresses functional assessment in a different context. Flight height, pace and limiting symptom are unspecified.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-red-02",
+      "rowId": "functional-red",
+      "domainId": "functional",
+      "originalDescription": "VO₂max <10 ml/kg/min",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "cpet-patel",
+        "cpet-pooled"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct CPET context; threshold untested",
+      "limitations": "Study measures and endpoints vary. Distinguish peak oxygen uptake from anaerobic threshold.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-red-03",
+      "rowId": "functional-red",
+      "domainId": "functional",
+      "originalDescription": "walk <200m",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "walk-inoue",
+        "exercise-ikeda"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct timed-test context; draft cutoff untested",
+      "limitations": "The draft specifies neither a timed test nor a measurement protocol.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-amber-01",
+      "rowId": "functional-amber",
+      "domainId": "functional",
+      "originalDescription": "1–2 flights",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "esc"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "Draft band has no esophagectomy validation.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-amber-02",
+      "rowId": "functional-amber",
+      "domainId": "functional",
+      "originalDescription": "VO₂max 10–14",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "cpet-patel",
+        "cpet-pooled"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct CPET context; band untested",
+      "limitations": "Continuous values above 14 and below 15 lack a category under a literal reading.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-amber-03",
+      "rowId": "functional-amber",
+      "domainId": "functional",
+      "originalDescription": "walk 200–500m",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "walk-inoue",
+        "exercise-ikeda"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct timed-test context; draft band untested",
+      "limitations": "500 m overlaps green. Test duration and protocol are unspecified.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-green-01",
+      "rowId": "functional-green",
+      "domainId": "functional",
+      "originalDescription": "≥3 flights",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "esc"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Indirect: noncardiac surgery",
+      "limitations": "The threshold has no esophagectomy validation.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-green-02",
+      "rowId": "functional-green",
+      "domainId": "functional",
+      "originalDescription": "VO₂max ≥15",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "cpet-patel",
+        "cpet-pooled"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct CPET context; threshold untested",
+      "limitations": "The draft threshold cannot establish low operative risk.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "functional-green-03",
+      "rowId": "functional-green",
+      "domainId": "functional",
+      "originalDescription": "walk ≥500m",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "walk-inoue",
+        "exercise-ikeda"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct timed-test context; draft cutoff untested",
+      "limitations": "500 m overlaps amber and the testing protocol is unspecified.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "nutrition-red-01",
+      "rowId": "nutrition-red",
+      "domainId": "nutrition",
+      "originalDescription": "BMI <16",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "espen"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Major surgery guideline context",
+      "limitations": "This nested cutoff also meets amber BMI <18.5. It is not a validated red rule.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "nutrition-red-02",
+      "rowId": "nutrition-red",
+      "domainId": "nutrition",
+      "originalDescription": "refractory cachexia",
+      "proposedCategory": "red",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "The draft supplies no definition or distinction from malnutrition.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "nutrition-amber-01",
+      "rowId": "nutrition-amber",
+      "domainId": "nutrition",
+      "originalDescription": "BMI <18.5",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "espen"
+      ],
+      "evidenceStatus": "guideline-supported",
+      "applicabilityToEsophagectomy": "Major surgery guideline, including upper GI",
+      "limitations": "Low BMI is relevant to nutritional evaluation. The draft bands overlap and the color is unvalidated.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "nutrition-amber-02",
+      "rowId": "nutrition-amber",
+      "domainId": "nutrition",
+      "originalDescription": ">15% wt loss",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "espen"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Major surgery guideline context",
+      "limitations": "No weight-loss time window, baseline or treatment context is specified.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "nutrition-amber-03",
+      "rowId": "nutrition-amber",
+      "domainId": "nutrition",
+      "originalDescription": "albumin <30 g/L",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "espen"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Major surgery guideline context",
+      "limitations": "Albumin also reflects inflammation and hepatic or renal disease. The isolated amber rule is unvalidated.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "nutrition-amber-04",
+      "rowId": "nutrition-amber",
+      "domainId": "nutrition",
+      "originalDescription": "sarcopenia",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "sarcopenia",
+        "espen"
+      ],
+      "evidenceStatus": "esophagectomy-observational",
+      "applicabilityToEsophagectomy": "Direct cohort and major surgery guideline context",
+      "limitations": "Specify method, cut points and timing. Association does not validate an amber category.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "nutrition-green-01",
+      "rowId": "nutrition-green",
+      "domainId": "nutrition",
+      "originalDescription": "BMI >18.5",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "espen"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Major surgery guideline context",
+      "limitations": "Exactly 18.5 is unassigned and BMI above this can coexist with malnutrition.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "nutrition-green-02",
+      "rowId": "nutrition-green",
+      "domainId": "nutrition",
+      "originalDescription": "stable nutrition",
+      "proposedCategory": "green",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "Stability has no defined observation window or measures.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "liver-red-01",
+      "rowId": "liver-red",
+      "domainId": "liver",
+      "originalDescription": "Child B–C cirrhosis",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "cirrhosis"
+      ],
+      "evidenceStatus": "esophagectomy-observational",
+      "applicabilityToEsophagectomy": "Direct for selected Child-Pugh B; C unresolved",
+      "limitations": "The cited operated cohort has limited B representation and no C, and cannot validate a stop rule.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "liver-amber-01",
+      "rowId": "liver-amber",
+      "domainId": "liver",
+      "originalDescription": "Child A compensated cirrhosis",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "cirrhosis"
+      ],
+      "evidenceStatus": "esophagectomy-observational",
+      "applicabilityToEsophagectomy": "Direct: selected operated patients",
+      "limitations": "Child-Pugh A and compensation are not interchangeable. Selected cohort outcomes cannot validate the draft category.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "liver-green-01",
+      "rowId": "liver-green",
+      "domainId": "liver",
+      "originalDescription": "No cirrhosis",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "cirrhosis"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct as a comparator",
+      "limitations": "Absence of cirrhosis does not establish low overall hepatic risk.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "renal-red-01",
+      "rowId": "renal-red",
+      "domainId": "renal",
+      "originalDescription": "Dialysis-dependent",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "kdigo",
+        "dialysis-series"
+      ],
+      "evidenceStatus": "guideline-supported",
+      "applicabilityToEsophagectomy": "Direct for kidney status; limited esophagectomy case evidence",
+      "limitations": "Document dialysis indication and chronicity. No color or eligibility rule follows from dialysis status.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "renal-red-02",
+      "rowId": "renal-red",
+      "domainId": "renal",
+      "originalDescription": "eGFR <15",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "kdigo"
+      ],
+      "evidenceStatus": "guideline-supported",
+      "applicabilityToEsophagectomy": "Direct for GFR classification; indirect for surgical risk",
+      "limitations": "Consistent with G5 in a CKD context. A single acute result does not establish chronic disease.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "renal-amber-01",
+      "rowId": "renal-amber",
+      "domainId": "renal",
+      "originalDescription": "CKD stage 3–4 (eGFR 15–45)",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "kdigo"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct staging discrepancy; surgical cutoff untested",
+      "limitations": "KDIGO G3–G4 spans 15–59 mL/min/1.73 m². The draft excludes eGFR above 45 through 59 from its stated band.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "renal-green-01",
+      "rowId": "renal-green",
+      "domainId": "renal",
+      "originalDescription": "Normal or mild CKD",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "kdigo"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct for kidney evaluation; indirect for surgical risk",
+      "limitations": "Normal filtration can coexist with kidney damage. Mild is undefined and albuminuria is absent.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cognition-red-01",
+      "rowId": "cognition-red",
+      "domainId": "cognition",
+      "originalDescription": "Dementia with heavy ADL dependence",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "cfs",
+        "cfs-eso"
+      ],
+      "evidenceStatus": "extrapolated",
+      "applicabilityToEsophagectomy": "Indirect for this cognitive rule; direct for broader frailty",
+      "limitations": "Neither CFS source validates the combined dementia and ADL threshold.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cognition-amber-01",
+      "rowId": "cognition-amber",
+      "domainId": "cognition",
+      "originalDescription": "Mild cognitive impairment, independent ADLs, mild support",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "cfs",
+        "cfs-eso"
+      ],
+      "evidenceStatus": "extrapolated",
+      "applicabilityToEsophagectomy": "Indirect for this composite; direct for broader frailty",
+      "limitations": "The draft does not define cognitive testing, ADL instrument or mild support.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "cognition-green-01",
+      "rowId": "cognition-green",
+      "domainId": "cognition",
+      "originalDescription": "Intact cognition, independent ADLs",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "cfs",
+        "cfs-eso"
+      ],
+      "evidenceStatus": "extrapolated",
+      "applicabilityToEsophagectomy": "Indirect for this composite; direct for broader frailty",
+      "limitations": "Frailty and rehabilitation needs can persist with intact cognition and independent basic ADLs.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "systemic-red-01",
+      "rowId": "systemic-red",
+      "domainId": "systemic",
+      "originalDescription": "Ongoing heavy alcohol",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "eras"
+      ],
+      "evidenceStatus": "guideline-supported",
+      "applicabilityToEsophagectomy": "Direct: esophagectomy perioperative guideline",
+      "limitations": "Supports addressing alcohol exposure. Heavy, timing, withdrawal risk and the draft color need definition.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "systemic-red-02",
+      "rowId": "systemic-red",
+      "domainId": "systemic",
+      "originalDescription": "active immunosuppression",
+      "proposedCategory": "red",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "Type, intensity, duration and indication are unspecified.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "systemic-red-03",
+      "rowId": "systemic-red",
+      "domainId": "systemic",
+      "originalDescription": "uncontrolled autoimmune disease",
+      "proposedCategory": "red",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "Disease activity and organ involvement vary; no definition supports the proposed color.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "systemic-amber-01",
+      "rowId": "systemic-amber",
+      "domainId": "systemic",
+      "originalDescription": "Past ARDS",
+      "proposedCategory": "amber",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "Timing, recovery, residual physiology and overlap with pulmonary assessment are unspecified.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "systemic-amber-02",
+      "rowId": "systemic-amber",
+      "domainId": "systemic",
+      "originalDescription": "prior chemo/radiation fibrosis",
+      "proposedCategory": "amber",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "Specify organ, severity and treatment timing. Pulmonary fibrosis could be counted twice.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "systemic-amber-03",
+      "rowId": "systemic-amber",
+      "domainId": "systemic",
+      "originalDescription": "ex-alcoholic abstinent",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "eras"
+      ],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Guideline context for alcohol; this criterion unverified",
+      "limitations": "The original wording is preserved for audit. Define prior exposure, duration of abstinence and current risks.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "systemic-green-01",
+      "rowId": "systemic-green",
+      "domainId": "systemic",
+      "originalDescription": "None",
+      "proposedCategory": "green",
+      "referenceIds": [],
+      "evidenceStatus": "unverified",
+      "applicabilityToEsophagectomy": "Esophagectomy applicability unresolved",
+      "limitations": "Absence can only refer to the listed factors, and requires distinguishing assessment from missing information.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "vascular-red-01",
+      "rowId": "vascular-red",
+      "domainId": "vascular",
+      "originalDescription": "Severe visceral ASO (occluded SMA/celiac, poor inflow)",
+      "proposedCategory": "red",
+      "referenceIds": [
+        "celiac",
+        "perfusion"
+      ],
+      "evidenceStatus": "esophagectomy-observational",
+      "applicabilityToEsophagectomy": "Direct conduit context; occlusion rule untested",
+      "limitations": "Celiac stenosis was associated with leak in one cohort. SMA occlusion, collateral adequacy and the composite threshold were not validated.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "vascular-amber-01",
+      "rowId": "vascular-amber",
+      "domainId": "vascular",
+      "originalDescription": "Diffuse ASO/calcified aorta but patent trunks",
+      "proposedCategory": "amber",
+      "referenceIds": [
+        "calcification",
+        "celiac"
+      ],
+      "evidenceStatus": "esophagectomy-observational",
+      "applicabilityToEsophagectomy": "Direct association; draft composite untested",
+      "limitations": "Degree and distribution of calcification may matter. Patency alone does not quantify flow.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    },
+    {
+      "id": "vascular-green-01",
+      "rowId": "vascular-green",
+      "domainId": "vascular",
+      "originalDescription": "No severe ASO",
+      "proposedCategory": "green",
+      "referenceIds": [
+        "calcification",
+        "celiac"
+      ],
+      "evidenceStatus": "expert-proposed",
+      "applicabilityToEsophagectomy": "Direct vascular context; green threshold untested",
+      "limitations": "No definition for severe or validated green cut point. Could also meet the amber wording.",
+      "lastReviewedDate": "2026-12-03",
+      "clinicalReviewStatus": "pending-human-review",
+      "categoryValidation": "unvalidated"
+    }
+  ]
+}
