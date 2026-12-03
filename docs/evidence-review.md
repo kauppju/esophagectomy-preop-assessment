@@ -43,7 +43,7 @@ The historical bibliography contains shorthand entries. The exact DUCA and D’J
 
 ## Publication approval
 
-- **Approved for public release on 2026-12-03.** The project owner approved this audit for publication as an educational prototype and authorized redistribution of the preserved historical checklist. [Decision record](../decisions.md)
+- **Approved for public release on 2026-12-03.** The project owner approved this audit for publication as an educational prototype and authorized redistribution of the preserved historical checklist. See ESTA-005 in the repository decision log.
 - Clinical review remains open. Check the ASA statement and full NCCN version, and review the evidence mappings, unresolved thresholds, and limitations before relying on any proposed criterion in research.
 - Confirm the application contains fictional examples only and the public asset bundle excludes registry and patient material.
 - Record subsequent content amendments with date and reviewer role. Publication approval is distinct from clinical validation.

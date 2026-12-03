@@ -190,7 +190,7 @@ function initializeAssessment(domains, evidence, referenceById) {
 }
 
 function initializeEvidence(domains, evidence, references, referenceById) {
-  byId('audit-status').textContent = `${evidence.criteria.length} criteria mapped · Reviewed ${evidence.reviewDate} · Human approval pending`;
+  byId('audit-status').textContent = `${evidence.criteria.length} criteria mapped · Reviewed ${evidence.reviewDate} · Clinical review pending`;
   const filter = byId('evidence-domain');
   const results = byId('audit-results');
   const audits = domains.map((domain) => {
